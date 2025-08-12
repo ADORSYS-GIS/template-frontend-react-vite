@@ -3204,21 +3204,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@plugin-web-update-notification/core@npm:1.7.1":
-  version: 1.7.1
-  resolution: "@plugin-web-update-notification/core@npm:1.7.1"
-  checksum: 10c0/2ca2f53d4f20c02f74d6e9489361840ff2c922156c6c6da1afd4fd3cbc21c34409fbc3278068cb47470d56e6ef8361f1dc601ff286db96d3836d68ed841b3e2e
+"@plugin-web-update-notification/core@npm:2.0.1":
+  version: 2.0.1
+  resolution: "@plugin-web-update-notification/core@npm:2.0.1"
+  checksum: 10c0/e1be4e6dba9784a85e217e35dc44ed8a620b234526bad0644e9fc78cefa25651496ab4eb11c0aeeb29634b19a2cfe10057ecc460f8c583b44785317cf3ebdc19
   languageName: node
   linkType: hard
 
-"@plugin-web-update-notification/vite@npm:^1.7.1":
-  version: 1.7.1
-  resolution: "@plugin-web-update-notification/vite@npm:1.7.1"
+"@plugin-web-update-notification/vite@npm:^2.0.1":
+  version: 2.0.1
+  resolution: "@plugin-web-update-notification/vite@npm:2.0.1"
   dependencies:
-    "@plugin-web-update-notification/core": "npm:1.7.1"
+    "@plugin-web-update-notification/core": "npm:2.0.1"
   peerDependencies:
-    vite: ^5.0.0 || >4.0.0 || ^3.0.0
-  checksum: 10c0/03b9118091d5f2d7e9c6b367b68a9cecfacbbe65e3ab5432e33db41d8d5424f99fd578b0fb01598387fddfcbf84b792af70d8fc850c822759b394f2ac418154e
+    vite: ^6.0.0 || ^5.0.0 || >4.0.0 || ^3.0.0
+  checksum: 10c0/35df73548aeb6395054415baafc7dc0a261b492df90f55a6e98ce200418fdb3f7d9eb3824bb3a6697ff7a97344148d72aa88cc84a37155ffad1fc1148a43f575
   languageName: node
   linkType: hard
 
@@ -13420,7 +13420,7 @@ __metadata:
     "@opentelemetry/resources": "npm:^1.30.0"
     "@opentelemetry/sdk-trace-web": "npm:^1.30.0"
     "@opentelemetry/semantic-conventions": "npm:^1.28.0"
-    "@plugin-web-update-notification/vite": "npm:^1.7.1"
+    "@plugin-web-update-notification/vite": "npm:^2.0.1"
     "@storybook/addon-essentials": "npm:^8.4.2"
     "@storybook/addon-interactions": "npm:^8.4.2"
     "@storybook/addon-onboarding": "npm:^8.4.2"
