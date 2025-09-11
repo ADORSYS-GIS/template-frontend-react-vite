@@ -2836,23 +2836,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opentelemetry/context-zone-peer-dep@npm:1.30.1":
-  version: 1.30.1
-  resolution: "@opentelemetry/context-zone-peer-dep@npm:1.30.1"
+"@opentelemetry/context-zone-peer-dep@npm:2.1.0":
+  version: 2.1.0
+  resolution: "@opentelemetry/context-zone-peer-dep@npm:2.1.0"
   peerDependencies:
     "@opentelemetry/api": ">=1.0.0 <1.10.0"
     zone.js: ^0.10.2 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0
-  checksum: 10c0/7439f08cc12c7678bb1ef7ed955930377bfa503c46dbae33545d15fc9ebd2af38ea5385c015fb99218850a4f7eb4f02d395f65592716b1c25a94a4a798e481e5
+  checksum: 10c0/b1f30fcd21cefd3a5451095c462b8a798ebe0366e399f0cc408bf98018f3f68fcbd7db3f9c979c745e81a874bae38ca57b61fa334f98c3325cce83d1ca3a6f2d
   languageName: node
   linkType: hard
 
-"@opentelemetry/context-zone@npm:^1.30.1":
-  version: 1.30.1
-  resolution: "@opentelemetry/context-zone@npm:1.30.1"
+"@opentelemetry/context-zone@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "@opentelemetry/context-zone@npm:2.1.0"
   dependencies:
-    "@opentelemetry/context-zone-peer-dep": "npm:1.30.1"
+    "@opentelemetry/context-zone-peer-dep": "npm:2.1.0"
     zone.js: "npm:^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0"
-  checksum: 10c0/40ca351cd2a29a5170386fa23dc8db0a827fa273e900ea5e7f07d2bb04968d6157957ca4312b31def29dbae07386160c8601577b7244b6fffe1b6e260202a33a
+  checksum: 10c0/c6dedcb1845ba1009e7a6dfbbb055cd45b680735ee009acecea8618a9a758f09b92e7508b66eb84b8cca2a65d8e9fe6848102f9738c67cb397fffdcd2127947a
   languageName: node
   linkType: hard
 
@@ -13450,7 +13450,7 @@ __metadata:
     "@fontsource/roboto": "npm:^5.1.1"
     "@opentelemetry/api": "npm:^1.9.0"
     "@opentelemetry/auto-instrumentations-web": "npm:^0.45.0"
-    "@opentelemetry/context-zone": "npm:^1.30.1"
+    "@opentelemetry/context-zone": "npm:^2.1.0"
     "@opentelemetry/exporter-trace-otlp-http": "npm:^0.57.0"
     "@opentelemetry/resources": "npm:^1.30.0"
     "@opentelemetry/sdk-trace-web": "npm:^1.30.0"
